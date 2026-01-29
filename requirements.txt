@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+faiss-cpu
+sentence-transformers
+pydantic
+python-multipart
+PyPDF2
+slowapi
+numpy
